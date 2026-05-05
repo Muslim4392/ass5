@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>todo list</h1>
+    <input type="text" id="pra" placeholder="enter your text">
+    <button onclick="addtext()">add</button>
+    <ul id="list"></ul>
+
+</body>
+<script>
+    function addtext(){
+       
+        let pra=document.getElementById("pra").value
+    
+        if (pra==="")return
+
+        let li=document.createElement("li")
+        li.textContent=pra
+
+        li.onclick=()=>li.style.textDecoration="line-through"
+
+
+   
+
+
+
+
+
+
+
+
+        document.getElementById("list").appendChild(li)
+        document.getElementById("text").value=""
+    }
+
+
+</script>
+</html>
